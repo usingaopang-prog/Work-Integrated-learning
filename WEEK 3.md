@@ -12,7 +12,7 @@ Mr Sebanda paid us a visit to perform troubleshooting by installing a new Wi-Fi 
 Mr Sebanda requested that we perform website restoration on the **Zonke website**, and he introduced my colleagues and me to two new platforms that are completely new to us as students — something we haven't used at school or been introduced to at school: **cPanel** and **Laravel**.
 
 Evidence:
-https://ls29.host-ww.net:2222/evo/filemanager/files?path=/domains/zonke.me 
+https://github.com/FredrickKcode/zonke-revamp/blob/main/resources/views/templates/basic/blog_details.blade.php 
 ---
 
 ## Day 13 — 7 October 2026
@@ -30,7 +30,7 @@ Or open Meet and enter this code: bsc-ezja-trs)
 
 I was working on Zonke and ensuring that it can run locally. I worked diligently and ensured that the code is running smoothly.
 Evidence:
-https://github.com/FredrickKcode/zonke-revamp
+(https://github.com/FredrickKcode/zonke-revamp/blob/main/resources/views/templates/basic/freelancer_explore.blade.php)
 
 ## Day 15 - 16 October 2026
 I continued working on the Zonke application and making the nessesary changes.
