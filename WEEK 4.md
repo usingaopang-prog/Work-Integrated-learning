@@ -14,15 +14,24 @@ https://github.com/usingaopang-prog/Hardware-testing-report/blob/main/hardware%2
 ## Day 19 — 26 October 2026
 
 Better improving the zonke application through redefining the blogs section of the zonke application. I added the code used to insert the pictures on the application.
+
+Evidence:
+https://github.com/FredrickKcode/zonke-revamp/blob/main/resources/views/templates/basic/pages.blade.php
 ---
 
 ## Day 20 — 30 October 2026
 
-Finalizing the combination of the changes and combining them into one and publish it onto the c panel so that the application can be live. I checked if the code I added on the pictures and information added on the blogs is there and is working locally on the machine that is being used to publish the application online.
+Finalizing the combination of the changes and combining them into one and publish it onto the c panel so that the application can be live. I checked if the code I added on the pictures and information added on the blogs is there and is working locally on the machine that is being used to publish the application online. 
+
+Evidence:
+https://github.com/FredrickKcode/zonke-revamp/blob/main/public_html/index.php
+
 ---
 ## Day 21 - 2 November 2026
 
 I uploaded the updated files of the Zonke website on C panel and checked if it runs found out that there is an issue with my database and I have to update my laptop to complete the task successfully. 
 
+Evidence:
+https://github.com/FredrickKcode/zonke-revamp/blob/main/public_html/Documentation/index.html
 ---
 
