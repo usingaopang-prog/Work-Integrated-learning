@@ -8,6 +8,7 @@ I checked whether the newly implemented blog features and content were displayin
 The meeting also covered functional testing, regression testing, defect tracking and resolution, User Acceptance Testing (UAT), and post-deployment monitoring. These testing approaches were discussed to ensure that application updates did not interfere with existing functionality and that the website continued to operate as expected.
 
 This activity improved my understanding of software testing and quality assurance, particularly the importance of verifying front-end changes against the actual application and checking for errors before considering development work complete.
+
 ---
 
 
