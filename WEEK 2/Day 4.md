@@ -1,3 +1,5 @@
+# Blockchain Silver Wallet Certification and WIL Progress Review
+
 ## Day 9 — 27 September 2026
 
 I attended an online Google Meet session organised at the request of Mr. Bernard Sibanda to discuss my progress towards completing the Blockchain Silver Wallet certification. During the meeting, we discussed the certification requirements, my progress towards meeting them and the remaining deliverables that needed to be completed.
