@@ -16,9 +16,3 @@ Evidence:
 <img width="1366" height="768" alt="Screenshot (118)" src="https://github.com/user-attachments/assets/1607fdd3-637e-44cb-92e3-333a19e24669" />
 
 ---
-<img width="1366" height="768" alt="Screenshot (119)" src="https://github.com/user-attachments/assets/9a936b40-0c0f-49a1-8538-91369d8d6642" />
-
----
-<img width="1366" height="768" alt="Screenshot (120)" src="https://github.com/user-attachments/assets/5e5ed421-c790-418e-a045-ae9a98b178ea" />
-
----
