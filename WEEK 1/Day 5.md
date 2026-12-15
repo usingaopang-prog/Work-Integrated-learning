@@ -1,3 +1,5 @@
+# Donation Application Development Progress Meeting
+
 ## Day 5 — 16 September 2026
 
-Mr. Sebanda organized an online meeting to discuss the team's progress on the **donation app** currently under development. The team provided updates on their **software development** activities, and I gained insight into the collaborative processes involved in application development. 
+I attended an online project progress meeting organised by Mr. Bernard Sebanda to discuss the development of the donation application. During the meeting, team members presented updates on their software development activities and shared information about the progress made on the application. I gained insight into how software development teams communicate, coordinate their tasks and monitor project progress. The meeting also helped me understand the importance of teamwork, communication and collaboration when developing a software application.
