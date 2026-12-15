@@ -1,3 +1,4 @@
+# Zonke Website Restoration Planning and Code Review
 ## Day 13 — 7 October 2026
 
 I requested that a meeting be arranged to discuss the restoration of the Zonke website and establish how the team would approach the required code adjustments. During the discussion, we considered the existing website code, which was developed using PHP, and discussed the importance of understanding the existing code structure before making changes.
