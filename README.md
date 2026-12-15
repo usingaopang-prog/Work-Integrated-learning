@@ -1,4 +1,4 @@
-# Work-Integrated Learning (WIL) Portfolio
+# Work-Integrated Learning 
 
 **Program:** Work-Integrated Learning at Richfield  
 **Duration:** 4 Weeks (4 September – 2 November 2026)  
