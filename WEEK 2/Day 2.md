@@ -11,6 +11,7 @@ Additionally, the proposed design addressed mobile responsiveness to ensure that
 I documented the proposed UI improvements in a design specification on GitHub, which provided a reference for the website redevelopment process.
 
 Evidence:
+---
 https://github.com/FredrickKcode/zonke/blob/main/UI%20desgin/design.md#zonkeme--ui-design-specification 
 ---
 
