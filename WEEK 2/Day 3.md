@@ -9,6 +9,7 @@ After completing the design deliverables, I uploaded the project files to my Git
 This activity strengthened my understanding of UI design, teamwork, Git version control and software project management.
 
 Evidence:
+---
 https://github.com/FredrickKcode/zonke/blob/main/UI%20desgin/design.md#zonkeme--ui-design-specification 
 ---
 
