@@ -11,11 +11,4 @@ Evidence:
 ---
 https://github.com/usingaopang-prog/Zonke-website-survey#webpage-errors-and-issues-report
 ---
-<img width="293" height="174" alt="pic 1" src="https://github.com/user-attachments/assets/cb8afab1-3b2c-4577-b496-129169523304" />
----
-<img width="293" height="179" alt="pic 2" src="https://github.com/user-attachments/assets/aee2ea7d-ad75-4845-abb4-21e19080bb25" />
----
-<img width="293" height="179" alt="pic 3" src="https://github.com/user-attachments/assets/42819c0a-02be-44be-b397-aaffe60d2038" />
----
-<img width="293" height="174" alt="pic 4" src="https://github.com/user-attachments/assets/80688b69-7a8f-449b-a7f7-42dda37359b9" />
----
+
