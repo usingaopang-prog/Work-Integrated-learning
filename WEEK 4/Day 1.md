@@ -10,6 +10,8 @@ The meeting also covered functional testing, regression testing, defect tracking
 This activity improved my understanding of software testing and quality assurance, particularly the importance of verifying front-end changes against the actual application and checking for errors before considering development work complete.
 
 ---
-![Uploading WhatsApp Image 2026-12-18 at 11.36.02 (1).jpeg…]()
+
+<img width="1280" height="746" alt="WhatsApp Image 2026-12-18 at 11 36 02 (1)" src="https://github.com/user-attachments/assets/87648a7a-4bf8-4f25-a570-3b78a0e6a855" />
+
 ---
 
