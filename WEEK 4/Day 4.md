@@ -13,3 +13,6 @@ Evidence:
 ---
 https://github.com/FredrickKcode/zonke-revamp/blob/main/public_html/index.php
 ---
+<img width="1280" height="728" alt="WhatsApp Image 2026-12-18 at 11 36 01" src="https://github.com/user-attachments/assets/d379ea5e-fb40-4212-b607-ead507375723" />
+---
+
