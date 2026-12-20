@@ -13,4 +13,7 @@ Evidence:
 ---
 https://github.com/FredrickKcode/zonke-revamp/blob/main/resources/views/templates/basic/pages.blade.php
 ---
-
+<img width="1280" height="747" alt="WhatsApp Image 2026-12-18 at 08 25 01" src="https://github.com/user-attachments/assets/44d29eb7-f27f-41a9-9d97-60b397b6d4fd" />
+---
+<img width="1280" height="751" alt="WhatsApp Image 2026-12-18 at 08 25 02" src="https://github.com/user-attachments/assets/e5345fec-a2c5-4d0f-a531-237875395655" />
+---
